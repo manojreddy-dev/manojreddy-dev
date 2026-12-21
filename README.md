@@ -35,8 +35,6 @@
 | Project | What it is |
 |---|---|
 | [voice-control](https://github.com/manojreddy-dev/voice-control) | Hands-free Mac control for Claude Code, with a safety guard hook |
-| [dsa-prep](https://github.com/manojreddy-dev/dsa-prep) | My data structures and algorithms practice, in Python |
-| [god-engineer-log](https://github.com/manojreddy-dev/god-engineer-log) | A log of my journey to become a god-level engineer |
 
 ## Currently
 
