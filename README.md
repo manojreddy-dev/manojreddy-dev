@@ -110,7 +110,6 @@ I build these on Claude Code. Vaibhav Sisinty is the inspiration for building th
 
 ## GitHub stats
 
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=manojreddy-dev&show_icons=true&hide_border=true&count_private=false" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manojreddy-dev&layout=compact&hide_border=true" alt="Top languages" />
-</p>
+Counts include my private and organisation repositories. Their names and details are never shown.
+
+![GitHub metrics](github-metrics.svg)
